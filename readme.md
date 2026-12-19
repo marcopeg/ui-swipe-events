@@ -1,6 +1,8 @@
 SwipeEvents
 ===========
 
+> **Historical project (unmaintained).** This repository is kept for reference. It no longer receives updates or security fixes.
+
 **SwipeEvents** is a standalone library which help in detecting **swiping actions** on both
 _mobile_ and _desktop_ enviroments.
 
